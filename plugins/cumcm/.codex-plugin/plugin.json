@@ -1,0 +1,22 @@
+{
+  "name": "cumcm",
+  "version": "0.1.0",
+  "description": "Reusable, evidence-driven workflows for China Undergraduate Mathematical Contest in Modeling projects.",
+  "author": {
+    "name": "CUMCM Agent contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CUMCM Agent",
+    "shortDescription": "Evidence-driven mathematical modeling workflow.",
+    "longDescription": "A modular skill set for parsing, researching, implementing, validating, and documenting isolated CUMCM cases.",
+    "developerName": "CUMCM Agent contributors",
+    "category": "Education",
+    "capabilities": ["Research", "Analysis", "Write"],
+    "defaultPrompt": [
+      "Create an isolated CUMCM case and parse the problem.",
+      "Map candidate models and pause at the human gate.",
+      "Validate this modeling result at every required layer."
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.tmp-validation/
+
+# Case-local generated environments and caches
+projects/*/.venv/
+projects/*/.cache/
+
+# Case data is local by default; keep only the reusable template.
+projects/*
+!projects/_template/
+!projects/_template/**

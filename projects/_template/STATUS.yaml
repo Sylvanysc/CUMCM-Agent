@@ -1,0 +1,24 @@
+schema_version: 1
+project:
+  case_id: TEMPLATE
+  title: ""
+  created_at: null
+
+plugin_version: 0.1.0
+skillset_version: 0.1.0
+workflow_version: 0.1.0
+
+current_stage: problem-analysis
+completed_stages: []
+
+human_gate:
+  waiting: false
+  requested_at: null
+  resolved_at: null
+
+selection:
+  models: []
+  algorithm: null
+  rationale: ""
+
+artifacts: []
