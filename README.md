@@ -1,6 +1,6 @@
 # CUMCM Agent
 
-CUMCM Agent is a lightweight Codex plugin and workflow for the China Undergraduate Mathematical Contest in Modeling. It combines seven modeling-specific Skills with Codex online research and three mature Superpowers software-engineering Skills.
+CUMCM Agent is a lightweight Codex plugin and workflow for the China Undergraduate Mathematical Contest in Modeling. It combines seven modeling-specific Skills with Codex online research and focused third-party engineering, literature, citation, and scientific-writing Skills.
 
 It is deliberately not an agent framework or an algorithm encyclopedia. For each problem it reasons about candidate model families, searches current authoritative sources, compares practical options, pauses for a human decision, and then supports implementation, validation, experiments, and paper delivery.
 
@@ -9,6 +9,7 @@ It is deliberately not an agent framework or an algorithm encyclopedia. For each
 - Codex with web access for current algorithm, paper, library, API, and repository research.
 - Python 3.10+ to run the two local helper scripts and architecture tests.
 - The **Superpowers** plugin from the official Codex Plugin Marketplace.
+- The four user-level research and writing Skills listed below.
 
 ### Install Superpowers
 
@@ -22,6 +23,26 @@ In the Codex app:
 4. Start a new task and confirm that `test-driven-development`, `systematic-debugging`, and `verification-before-completion` are available.
 
 CUMCM currently relies only on those three Superpowers Skills. Record the actual installed version shown by Codex; do not infer it from a temporary marketplace checkout.
+
+### External capabilities
+
+Engineering:
+
+- Superpowers `test-driven-development`
+- Superpowers `systematic-debugging`
+- Superpowers `verification-before-completion`
+
+Research and implementation:
+
+- `source-driven-development` from `addyosmani/agent-skills`
+- `paper-lookup` from `K-Dense-AI/scientific-agent-skills`
+
+Writing:
+
+- `citation-management` from `K-Dense-AI/scientific-agent-skills`
+- `scientific-writing` from `K-Dense-AI/scientific-agent-skills`
+
+These third-party Skills are installed in the user's Codex Skills directory and are not copied into this repository. Algorithms, software libraries, APIs, and other mutable facts are researched online when needed rather than stored in a static local knowledge base.
 
 ## CUMCM Skills
 
@@ -42,16 +63,16 @@ The generated registry with versions and stages is in [docs/SKILLS.md](docs/SKIL
 ```text
 Problem
   -> problem-analysis
-  -> model-research-selection + online research
+  -> model-research-selection + Web Search + bounded paper-lookup
   -> HUMAN GATE
-  -> implementation-research
+  -> implementation-research + source-driven-development
   -> Superpowers TDD
   -> numerical-validation
        FAIL -> systematic-debugging -> repair -> validate again
        PASS
   -> experiment-analysis
   -> verification-before-completion
-  -> paper-engineering
+  -> paper-engineering + citation-management + scientific-writing
   -> verification-before-completion
   -> Done
 ```

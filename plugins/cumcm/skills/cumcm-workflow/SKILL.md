@@ -24,6 +24,12 @@ Use this as the main entry point when the user supplies a mathematical modeling 
 8. Use `experiment-analysis`, then Superpowers `verification-before-completion`.
 9. Use `paper-engineering`, then run `verification-before-completion` again before claiming the case is done.
 
+## Supporting capabilities
+
+- Research: Codex Web Search, plus `paper-lookup` where scholarly literature is useful.
+- Implementation research: `source-driven-development` for mutable library and API facts.
+- Paper: `citation-management` for reference accuracy and `scientific-writing` for scientific argumentation and presentation.
+
 Use online research whenever technical facts may have changed. Continue autonomously between stages except at the Human Gate or when a materially ambiguous choice requires the user.
 
 If Superpowers is unavailable, report the missing dependency instead of silently replacing its engineering rules.

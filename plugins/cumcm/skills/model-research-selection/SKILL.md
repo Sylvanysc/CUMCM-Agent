@@ -18,6 +18,10 @@ For each candidate, connect the model family to the objective, data type, mechan
 
 Mutable or current technical facts MUST be verified online. Search for appropriate algorithms, original papers, recent high-quality reviews, official projects, maintained implementations, and relevant recent benchmarks.
 
+For literature-backed model or algorithm research, use `paper-lookup` when scholarly evidence materially improves the decision. Keep the retrieval bounded to enough high-quality evidence to compare the candidates; do not perform an exhaustive literature review unless the problem genuinely requires one.
+
+Use general Codex Web Search for current software, project, documentation, and ecosystem information. `paper-lookup` supplements rather than replaces ordinary Web Search.
+
 Prefer, in order:
 
 1. official documentation;

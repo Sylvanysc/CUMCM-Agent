@@ -22,4 +22,6 @@ The paper must explain:
 
 Keep equations, code, tables, figures, metrics, units, and reported values mutually consistent and traceable to case artifacts. Use citations for external claims, do not invent evidence or conceal failed checks, and keep the paper under `paper/`.
 
+Use `citation-management` to verify existing references, DOIs, bibliographic metadata, and BibTeX records. Use `scientific-writing` for evidence-bound scientific argumentation and manuscript-quality presentation. Activate these capabilities during paper engineering rather than during problem analysis, model screening, or implementation.
+
 Before declaring completion, use Superpowers `verification-before-completion` to run the relevant consistency, build, and reproducibility checks and read their full output.
